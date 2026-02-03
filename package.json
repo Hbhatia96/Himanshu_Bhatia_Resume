@@ -1,12 +1,15 @@
 {
   "name": "himanshu-bhatia---3d-digital-cv",
+  "homepage": "https://hbhatia96.github.io/Himanshu_Bhatia_Resume/"
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.2.4",
@@ -15,7 +18,8 @@
     "lucide-react": "0.475.0",
     "three": "0.170.0",
     "@react-three/fiber": "9.0.0-rc.0",
-    "@react-three/drei": "9.121.1"
+    "@react-three/drei": "9.121.1",
+    "gh-pages": "^6.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
