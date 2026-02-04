@@ -113,8 +113,8 @@ export const PROJECTS: Project[] = [
     description: "Non-custodial crypto wallet and swap platform with a comprehensive admin panel.",
     techStack: ["Gatsby", "React", "Lottie Animations", "Material UI"],
      links: [
-      { label: "Web Design", url: "https://whimsical.com/wireframes-EVRYdVzr5fPVDpB4m5QG8y" },
-      { label: "Dashboard Design", url: "https://whimsical.com/wireframes-EVRYdVzr5fPVDpB4m5QG8y" }
+      { label: "Web Design", url: "https://www.behance.net/gallery/106958089/Rupeso-Website-design" },
+      { label: "Dashboard Design", url: "https://www.behance.net/gallery/106958089/Rupeso-Website-design" }
     ]
   },
   {

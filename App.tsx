@@ -409,7 +409,7 @@ export const App: React.FC = () => {
                       animate={{ opacity: 1, x: 0 }}
                       className="flex-1 text-center lg:text-left"
                     >
-                      <div className={`flex items-center self-baseline justify-self-start mb-6 px-6 py-2 rounded-full border backdrop-blur-md ${theme === 'dark' ? 'bg-slate-800/50 border-slate-700/50' : 'bg-white/80 border-slate-200 shadow-sm'}`}>
+                      <div className={`flex items-center self-baseline justify-self-center lg:justify-self-start mb-6 px-6 py-2 rounded-full border backdrop-blur-md ${theme === 'dark' ? 'bg-slate-800/50 border-slate-700/50' : 'bg-white/80 border-slate-200 shadow-sm'}`}>
                         <span className="text-cyan-500 text-xs font-black tracking-[0.3em] uppercase ">Senior Web Developer </span> <span className="text-xl pl-1">✨</span>
                       </div>
                       <h1 className="text-7xl md:text-9xl font-black font-display tracking-tighter leading-[0.9]">
